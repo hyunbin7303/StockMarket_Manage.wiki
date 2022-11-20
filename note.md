@@ -1,0 +1,69 @@
+Market Cap(=the number of share*current market price.): 시가총액, 
+
+Enterprise Value(=Market Cap+total debt-Cash): 기업의 총 가치, 기업을 매각한다고 할 시 기업의 자산상의 가치를 의미. 단순히 시가 총액만을 의미하지 않고, Market Cap과 Cash(부채/현물성 자)를 포함해서 작성해야함.
+Capital Structure(자본조달의 원천인 자기자본과 부채의 구성비율의 조합)가 포함되어있으므로 Market Cap보다는 더 좋은 indicator라고도 표현함. EV/revenue, EV/EBITDA 같은 것으로 사용함. 
+
+*Trailing P/E(Market Value per Share / Earnings per Share.)*:  price-earning ratio 즉 한 주의 가격과 한 주당 순이익간의 비율의 의미. 이때 trailing의 의미는 지난 12개월간의 순이익을 고려하겠다는 의미.
+산업군별로 P/E 특성에 차이가 크므로 P/E에 대해서 두회사간의 비교를 할때는 동일 산업군이어야함. P/E값이 낮을수록 즉 기업이 한주당 버는 돈에 비해서 주식가격이 비싸지않으므로 매력적이라고 생각할 수 있음.
+이론적으로 P/E는 negative 값이 될 수있다. 즉 loss(손해)를 봤을때. 하지만 이경우 N/A(yahoo finance 기준)로 표시됨. 투자 사이트마다 다름 표현해주는곳도있긴함
+
+Forward P/E: 향후 12개월간의 예측 순이익에 따른 값. 만약 Trailing과 Forward간에 비교를 하게 될경우, Forward 값이 낮다면, 즉 회사가 미래에 더 순이익을 많이 낼수 있다고 판단할 수 있음.
+
+PEG Ratio(=price/earning to growth ratio): P/E의 경우 회사의 growth rate( 이익/매출 성장률)는 반영할 수 없지만 PEG는 반영. P/E값을 최근 5년간의 이익 성장률로 나눈 값이다. 즉 이익 성장률이 클수록 더 낮은 값이 되므로, PEG가 낮을 수록 저평가된 주식.(yahoo finance의 경우 5년간의 이익 성장률을 참고로함.)
+positive 이지만 1보다 낮은 값일 수록 좋은 회사.(즉 P/E값도 낮고, 성장률은 높은), 반대로 PEG가 2가 넘을 경우에는 성장률이 매우 낮으므로 좋지않음.
+EPS Growth rate값은 예를들어 아래와 같이 계산 가능하다. 즉 growth rate의 경우에는 성장률을 구하고 1을 빼주고 뒤 100을 곱해서 퍼센트값을 그대로 쓴다. 
+Company A:
+Price per share = $46
+EPS this year = $2.09
+EPS last year = $1.74
+P/E ratio = $46 / $2.09 = 22
+Earnings growth rate = ($2.09 / $1.74) - 1 = 20%
+PEG ratio = 22 / 20 = 1.1
+
+Price/Sales(=Stock Price per Share / Net Sales) (ttm): stock price와 revenue간의 관계 즉 주식가격과 한주당 순 매출간의 관계. 대부분의 투자자가 P/S ratio를 더 신뢰한다. 매출이란것 자체가 회계 관리등을 통해서 조작되기 어렵기 때문.
+P/E와 마찬가지로 lower P/S가 더 매력적임. 한주당 매출이 높다는 의미.
+
+Price/Book(=Stock Price / (Total Assets – Intangible Assets & Liabilities)) (mrq): 회사의 시가총액과 book value간의 ratio. 
+book value?: 회계장부상 가격. total asset- liabilities. 즉 자산 - 부채. 
+book value는 회사가 청산을 거친 경우 주식의 가치를 나타내는 반면, Enterprise Value는 현금으로 부채를 갚기 위해 회사를 완전히 소유하는 데 드는 가격. 즉 후자가 주로 더 큰값. 
+마찬가지로 작을 수록 저평가로 생각 할 수있고, 주로 PBR이라고 표현됨.
+
+Debt vs liablilities: Dept 의 경우 대출 등의 일반적인 빚. 이에반해 liablilities의 경우 외상매입계정, 미지급비용, 이연수익등 향후 현금 지출이 발생할수 있는것 즉 더 광의의 의미의 빚.
+
+Enterprise Value/Revenue(=Enterprise Value / Revenue):기업가치 대비 매출 작을수록 저평가
+
+EBITDA: :이자비용(Interest), 세금(Tax), 감가상각비 (Depreciation & Amortization) 등을 빼기 전 순이익을 의미한다. 흔히들 기업의 실제 현금 창출력을 추측하는 지표로 사용된다. 엄연히 실제 현금 창출력과는 거의 상관이 없는 가상의 지표라는 것을 반드시 유념해야 된다. 특히 매출채권, 미청구공사로 인해 고질적인 회계 논란을(완성도 문제) 빚는 수주산업인 건설업, 조선업 등에서 EBITDA란 어떤 측면에서도 아무 짝에도 쓸모가 없다.
+
+Enterprise Value/EBITDA : 기업의가치를 측정하는 용도 P/E대체로 사용되기도함.  10이하면 괜찮은 지표 마켓평균은 대략 15정도. 참고만하면되는 값.
+
+Fiscal Year: 회계상 1년을 의미하며, 단순히 1월부터 12월을 의미하지 않는다. yahoo 에선 각 회사별로 언제끝나는지 알 수 있음. 
+
+Profitability
+Profit Margin(=Net Income/ Net Sales(revenue)): 순이익률을 의미, 산업군 별로 차이가 있고 당연히 높을 수록 좋음
+
+Operating Margin(ttm)(=Operating Income/Net sales): 영업이익률을 의미, 영업이익이란 이익으로부터, 영업비용(물건을 판매하기 위해 필요한 임금 및 비용)을 제외한 값. 높을수록 좋은 값.
+
+Management Effectiveness
+Return on Assets (ttm)(=Net Income/ Total Asset): ROA 자산(부채와 자본)대비 순이익 창출률, 즉 회사 자산을 얼마나 효율적으로 이익을 내는데 사용하는지 파악하는 지표. 순 자본 외에 부채가 포함되어있기 때문에 레버리지를 얼마나 잘 활용하는지 알 수 있음. 간혹 스타트업의 경우에는 자본이 부족해서, 부채를 끌어오는 경우가 있는데 이경우에는 ROA로 봐줘야한다. 
+
+Return of Equity(순지분)(ttm)(=Net Income/Shareholder's Equity): 회사의 시가총액이 아닌 자기자본 즉 순자산(자산-부채) 대비 순이익 창출률. 일반적으로 자기자본이익률이 꾸준히 나오는 기업에 투자하는것을 좋게봄. 지속적으로 10이상이 나오는 기업이 좋음. ROE가 높을수록 성장가능성이 높음.
+
+ROA vs ROE : ROE가 높았는데 ROA도 높거나 비슷하다면 부채또한 잘 활용하는 기업. ROE 대비 ROA가 현저히 낮을 경우 부채를 통한 이익창출이 적으므로 위험할수도있다.
+
+Income statement:
+Revenue(ttm): 회사의 총소득, 
+
+Revenue Per Share (ttm): 주당 매출 
+
+Quarterly Revenue Growth: 분기별 매출 증가율. 작년 동분기 대비 현재분기의 매출 상승률
+
+Gross profit: 매출에서 물건을 파는데 필요한 직접적으로 연관된 비용을 제거한 값. (생산비) 하지만 생산에 직접적으로 연관되지 않은 임대료, 임금 등은 같이 포함되어있지않음. 
+
+EBITDA: :이자비용(Interest), 세금(Tax), 감가상각비 (Depreciation & Amortization) 등을 빼기 전 순이익을 의미한다.
+
+Net Income Avi to Common(Net income- preferred dividends): EPS를 계산하는데 사용한다. 일반 주식 소유자들에 대한 순이익. 순이익에서 우선배당을 제외. 
+Earnings Per Share (EPS) = (Net Income – Preferred dividends) / Outstanding Shares.
+
+Diluted EPS: 보수적인방식으로 EPS를 계산하는 법. 일반적인 EPS보다 작다. 전환사채가 모두 행사됬을때의 값. 
+
+Quarterly Earnings Growth: 회사의 순이익이 작년 동분기 대비 얼마나 성장했는지 비율
