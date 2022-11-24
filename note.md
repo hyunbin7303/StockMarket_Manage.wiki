@@ -34,7 +34,10 @@ book value?: 회계장부상 가격. total asset- liabilities. 즉 자산 - 부�
 * Debt vs liablilities: Dept 의 경우 대출 등의 일반적인 빚. 이에반해 liablilities의 경우 외상매입계정, 미지급비용, 이연수익등 향후 현금 지출이 발생할수 있는것 즉 더 광의의 의미의 빚.
 * Enterprise Value/Revenue(=Enterprise Value / Revenue):기업가치 대비 매출 작을수록 저평가
 
-* EBITDA: :이자비용(Interest), 세금(Tax), 감가상각비 (Depreciation & Amortization) 등을 빼기 전 순이익을 의미한다. 흔히들 기업의 실제 현금 창출력을 추측하는 지표로 사용된다. 엄연히 실제 현금 창출력과는 거의 상관이 없는 가상의 지표라는 것을 반드시 유념해야 된다. 특히 매출채권, 미청구공사로 인해 고질적인 회계 논란을(완성도 문제) 빚는 수주산업인 건설업, 조선업 등에서 EBITDA란 어떤 측면에서도 아무 짝에도 쓸모가 없다.
+* **EBITDA**(Earnings Before Interest, Taxes, Depreciation and Amortization) :이자비용(Interest), 세금(Tax), 감가상각비 (Depreciation & Amortization) 등을 빼기 전 순이익을 의미한다. 흔히들 기업의 실제 현금 창출력을 추측하는 지표로 사용된다. 엄연히 실제 현금 창출력과는 거의 상관이 없는 가상의 지표라는 것을 반드시 유념해야 된다. 
+*특히 매출채권, 미청구공사로 인해 고질적인 회계 논란을(완성도 문제) 빚는 수주산업인 건설업, 조선업 등에서 EBITDA란 어떤 측면에서도 아무 짝에도 쓸모가 없다.*
+>   EBITDA = Net Income + Taxes + Interest Expense + Depreciation & Amortization 
+
 * Enterprise Value/EBITDA : 기업의가치를 측정하는 용도 P/E대체로 사용되기도함.  10이하면 괜찮은 지표 마켓평균은 대략 15정도. 참고만하면되는 값.
 * Fiscal Year: 회계상 1년을 의미하며, 단순히 1월부터 12월을 의미하지 않는다. yahoo 에선 각 회사별로 언제끝나는지 알 수 있음. 
 * Profitability: Profit Margin(=Net Income/ Net Sales(revenue)): 순이익률을 의미, 산업군 별로 차이가 있고 당연히 높을 수록 좋음
@@ -44,10 +47,14 @@ book value?: 회계장부상 가격. total asset- liabilities. 즉 자산 - 부�
 ### Return on Assets (ttm)(=Net Income/ Total Asset)
 ROA 자산(부채와 자본)대비 순이익 창출률, 즉 회사 자산을 얼마나 효율적으로 이익을 내는데 사용하는지 파악하는 지표. 순 자본 외에 부채가 포함되어있기 때문에 레버리지를 얼마나 잘 활용하는지 알 수 있음. 간혹 스타트업의 경우에는 자본이 부족해서, 부채를 끌어오는 경우가 있는데 이경우에는 ROA로 봐줘야한다. 
 
+
 ### ROE(Return of Equity)
 Return of Equity(순지분)(ttm)(=Net Income/Shareholder's Equity): 회사의 시가총액이 아닌 자기자본 즉 순자산(자산-부채) 대비 순이익 창출률. 일반적으로 자기자본이익률이 꾸준히 나오는 기업에 투자하는것을 좋게봄. 지속적으로 10이상이 나오는 기업이 좋음. ROE가 높을수록 성장가능성이 높음.
 
 ROA vs ROE : ROE가 높았는데 ROA도 높거나 비슷하다면 부채또한 잘 활용하는 기업. ROE 대비 ROA가 현저히 낮을 경우 부채를 통한 이익창출이 적으므로 위험할수도있다. ROA랑 ROE의 차이가 클수록 부정적.
+> ROA factors in a company's debt while return on equity does not. 
+> It's always best to compare the ROA of companies within the same industry since they might share the similar asset base. 
+> ROA = Net income / Total assets
 
 ### ROR(Rate of Return) 
 * A rate of return (RoR) is the net gain or loss of an investment over a specified time period, expressed as a percentage of the investment's initial cost. When calculating the rate of return, you are determining the percentage change from the beginning of the period until the end. 
