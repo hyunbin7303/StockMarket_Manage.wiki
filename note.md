@@ -1,4 +1,12 @@
 # 용어정리
+* Revenue(ttm): 회사의 총소득, 
+* Revenue Per Share (ttm): 주당 매출 
+* Quarterly Revenue Growth: 분기별 매출 증가율. 작년 동분기 대비 현재분기의 매출 상승률
+* Gross profit: 매출에서 물건을 파는데 필요한 직접적으로 연관된 비용을 제거한 값. (생산비) 하지만 생산에 직접적으로 연관되지 않은 임대료, 임금 등은 같이 포함되어있지않음. 
+* Net Income Avi to Common(Net income- preferred dividends): EPS를 계산하는데 사용한다. 일반 주식 소유자들에 대한 순이익. 순이익에서 우선배당을 제외. 
+Earnings Per Share (EPS) = (Net Income – Preferred dividends) / Outstanding Shares.
+* Diluted EPS: 보수적인방식으로 EPS를 계산하는 법. 일반적인 EPS보다 작다. 전환사채가 모두 행사됬을때의 값. 
+* Quarterly Earnings Growth: 회사의 순이익이 작년 동분기 대비 얼마나 성장했는지 비율
 * Market Cap(=the number of share*current market price.): 시가총액 
 * Enterprise Value(=Market Cap+total debt-Cash): 기업의 총 가치, 기업을 매각한다고 할 시 기업의 자산상의 가치를 의미. 단순히 시가 총액만을 의미하지 않고, Market Cap과 Cash(부채/현물성 자)를 포함해서 작성해야함. Capital Structure(자본조달의 원천인 자기자본과 부채의 구성비율의 조합)가 포함되어있으므로 Market Cap보다는 더 좋은 indicator라고도 표현함. EV/revenue, EV/EBITDA 같은 것으로 사용함. 
 
@@ -27,7 +35,6 @@ book value?: 회계장부상 가격. total asset- liabilities. 즉 자산 - 부�
 * Enterprise Value/Revenue(=Enterprise Value / Revenue):기업가치 대비 매출 작을수록 저평가
 
 * EBITDA: :이자비용(Interest), 세금(Tax), 감가상각비 (Depreciation & Amortization) 등을 빼기 전 순이익을 의미한다. 흔히들 기업의 실제 현금 창출력을 추측하는 지표로 사용된다. 엄연히 실제 현금 창출력과는 거의 상관이 없는 가상의 지표라는 것을 반드시 유념해야 된다. 특히 매출채권, 미청구공사로 인해 고질적인 회계 논란을(완성도 문제) 빚는 수주산업인 건설업, 조선업 등에서 EBITDA란 어떤 측면에서도 아무 짝에도 쓸모가 없다.
-
 * Enterprise Value/EBITDA : 기업의가치를 측정하는 용도 P/E대체로 사용되기도함.  10이하면 괜찮은 지표 마켓평균은 대략 15정도. 참고만하면되는 값.
 * Fiscal Year: 회계상 1년을 의미하며, 단순히 1월부터 12월을 의미하지 않는다. yahoo 에선 각 회사별로 언제끝나는지 알 수 있음. 
 * Profitability: Profit Margin(=Net Income/ Net Sales(revenue)): 순이익률을 의미, 산업군 별로 차이가 있고 당연히 높을 수록 좋음
@@ -42,13 +49,5 @@ Return of Equity(순지분)(ttm)(=Net Income/Shareholder's Equity): 회사의 �
 
 ROA vs ROE : ROE가 높았는데 ROA도 높거나 비슷하다면 부채또한 잘 활용하는 기업. ROE 대비 ROA가 현저히 낮을 경우 부채를 통한 이익창출이 적으므로 위험할수도있다. ROA랑 ROE의 차이가 클수록 부정적.
 
-# Income statement
-* Revenue(ttm): 회사의 총소득, 
-* Revenue Per Share (ttm): 주당 매출 
-* Quarterly Revenue Growth: 분기별 매출 증가율. 작년 동분기 대비 현재분기의 매출 상승률
-* Gross profit: 매출에서 물건을 파는데 필요한 직접적으로 연관된 비용을 제거한 값. (생산비) 하지만 생산에 직접적으로 연관되지 않은 임대료, 임금 등은 같이 포함되어있지않음. 
-* EBITDA: :이자비용(Interest), 세금(Tax), 감가상각비 (Depreciation & Amortization) 등을 빼기 전 순이익을 의미한다.
-* Net Income Avi to Common(Net income- preferred dividends): EPS를 계산하는데 사용한다. 일반 주식 소유자들에 대한 순이익. 순이익에서 우선배당을 제외. 
-Earnings Per Share (EPS) = (Net Income – Preferred dividends) / Outstanding Shares.
-* Diluted EPS: 보수적인방식으로 EPS를 계산하는 법. 일반적인 EPS보다 작다. 전환사채가 모두 행사됬을때의 값. 
-* Quarterly Earnings Growth: 회사의 순이익이 작년 동분기 대비 얼마나 성장했는지 비율
+### ROR(Rate of Return) 
+* A rate of return (RoR) is the net gain or loss of an investment over a specified time period, expressed as a percentage of the investment's initial cost. When calculating the rate of return, you are determining the percentage change from the beginning of the period until the end. 
