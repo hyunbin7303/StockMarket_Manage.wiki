@@ -58,3 +58,28 @@ ROA vs ROE : ROE가 높았는데 ROA도 높거나 비슷하다면 부채또한 �
 
 ### ROR(Rate of Return) 
 * A rate of return (RoR) is the net gain or loss of an investment over a specified time period, expressed as a percentage of the investment's initial cost. When calculating the rate of return, you are determining the percentage change from the beginning of the period until the end. 
+
+
+### things to update.
+* M2 지표에 대한 이해 업그레이드 
+* interest_expense_operating(=Total Debt x Interest Rate): 이자 비용, 즉 fund, 채권, 빚등에 대한 이자 지출 비용. 영업외 지출로 보통 income statement에 표현되는데, operating이 붙은 이유는 모르겠음. balance sheet에서는 이자에 대해 지불할 예정이면 current liablilites에 표시되고, 이미 지불한 경우라면 current assets의 prepaid로 표현.
+* net_income_loss_attributable_to_noncontrolling_interest: 자회사의 비지배 지분에 해당하는 순이익(손실) 예를들어 자회사에 대해 모회사가 80%지분을 갖고있다면, 20%에 대한 순이익(손실). 연결재무제표에서, 주주입장의 진정한 순이익은 지배기업에 귀속되는 순이익인 지배지분 순이익이다.(지배기업 순이익+자회사의 순이익중 지배기업의 지분율)
+* participating_securities_distributed_and_undistributed_earnings_loss_basic:(??? 먼뜻인지모르겟음)  참여 증권 분배 및 미분배 수익 손실
+* income_tax_expense_benefit(=Tax Expense = Effective Tax Rate x Taxable Income): 수입에 대한 세금 지출
+* net_income_loss_available_to_common_stockholders_basic: 비용/세금까지 공제된 순이익에서 우선주 관련 배당금을 뺀 금액.
+* preferred_stock_dividends_and_other_adjustments: 우선주의 배당총액등 순이익을 도출하는 필요한 금액.
+* diluted_earnings_per_shar(=(Net income-preferred stock Dividends)/(Average Outstading Shares + Dilutive Shares)): 단순히 보통주에 대해서만 따지는 EPS와 달리, 주식으로 변경가능한 채권/우선주 등까지 포함하여 계산한 EPS
+* basic_earnings_per_share(= (Net income-preferred stock Dividends)/(Average Outstading Shares): 일반적인 EPS. 한주당 버는 수익.
+* cost_of_revenue: 제품에 대한 생산/배달, 고객 서비스등에 필요한 금액. cost of goods sold (COGS)와는 다른데, 마케팅이나, 생산외 비용도 포함하기때문. 
+* nonoperating_income_loss: 영업외 손익. 회사가 직접하는 주식투자, 부동산 임대료 등등.
+* costs_and_expenses: ???Cost는 일반적으로 사거나 소유하기 위해 드는 비용. expense의 경우 고정적으로 임대료, 임금등 지출되는 부분.
+* revenues: 수입(매출)
+* income_loss_from_continuing_operations_after_tax: 세금이 공제된, 영업 이익. 여기서의 영업은 주된 영업을 이미. 자동차회사의 경우 차판매.
+* operating_income_loss: 영업이익
+* operating_expenses: 영업 지출(비용) - Operating expenses are expenses a business incurs in order to keep it running, such as staff wages and office supplies. Operating expenses do not include [cost of goods sold].
+* income_tax_expense_benefit_deferred: balance sheet에서 liability(부채)로 기록되는데, 세법과, 회사의 회계방식 차이에 따른 이익차이로 인해 발생함. 이로인해 회사의 payable income 총 세금 비용과 차이가 존재.
+* net_income_loss:순이익(손실)
+* income_loss_from_continuing_operations_before_tax: 세금 공제되기 전의 주 영업이익
+* gross_profit(=Net sales−CoGS) : 매출 총이익. 회사의 노동력, 공급망의 효율성을 알수 있는 지표.
+* net_income_loss_attributable_to_parent:  지배기업에 해당하는 순이익(손실) 연결총이익.
+* benefits_costs_expenses: ????
