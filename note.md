@@ -1,6 +1,7 @@
 # 용어정리
 * Revenue(ttm): 회사의 총소득, 
 * Revenue Per Share (ttm): 주당 매출 
+* Net revenue - 총매출
 * Quarterly Revenue Growth: 분기별 매출 증가율. 작년 동분기 대비 현재분기의 매출 상승률
 * Gross profit: 매출에서 물건을 파는데 필요한 직접적으로 연관된 비용을 제거한 값. (생산비) 하지만 생산에 직접적으로 연관되지 않은 임대료, 임금 등은 같이 포함되어있지않음. 
 * Net Income Avi to Common(Net income- preferred dividends): EPS를 계산하는데 사용한다. 일반 주식 소유자들에 대한 순이익. 순이익에서 우선배당을 제외. 
@@ -83,3 +84,6 @@ ROA vs ROE : ROE가 높았는데 ROA도 높거나 비슷하다면 부채또한 �
 * gross_profit(=Net sales−CoGS) : 매출 총이익. 회사의 노동력, 공급망의 효율성을 알수 있는 지표.
 * net_income_loss_attributable_to_parent:  지배기업에 해당하는 순이익(손실) 연결총이익.
 * benefits_costs_expenses: ????
+
+
+* Cost of sales - 매출 원가
