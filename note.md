@@ -85,5 +85,15 @@ ROA vs ROE : ROE가 높았는데 ROA도 높거나 비슷하다면 부채또한 �
 * net_income_loss_attributable_to_parent:  지배기업에 해당하는 순이익(손실) 연결총이익.
 * benefits_costs_expenses: ????
 
-
 * Cost of sales - 매출 원가
+
+
+### Owner earnings
+ Onwer earnings = 당기순이익 + 감가상각비 - 자본지출.
+`Owners earnings = Net income + Non-cash charges - Maintenance capital expenditures (CapEx)`
+회사가 압도적인 성과를 내기 위해서 자본적 지출을 벼로 필요치 않는 것을 선호로 한다.
+Buffett uses owner earnings to help him determine the cash flow of any given company.
+Buffett  considers depreciation and amortization real expenses and this formula takes those into account.
+
+> "If we think through these questions, we can gain some insights about what may be called "owner earnings." These represent (a) reported earnings plus (b) depreciation, depletion, amortization, and certain other non-cash charges such as Company N's items (1) and (4) less (c) the average annual amount of capitalized expenditures for plant and equipment, etc. that the business requires to fully maintain its long-term competitive position and its unit volume. (If the business requires additional working capital to maintain its competitive position and unit volume, the increment also should be included in (c). However, businesses following the LIFO inventory method usually do not require additional working capital if unit volume does not change.)"
+- Warran Buffet
