@@ -97,3 +97,18 @@ Buffett  considers depreciation and amortization real expenses and this formula 
 
 > "If we think through these questions, we can gain some insights about what may be called "owner earnings." These represent (a) reported earnings plus (b) depreciation, depletion, amortization, and certain other non-cash charges such as Company N's items (1) and (4) less (c) the average annual amount of capitalized expenditures for plant and equipment, etc. that the business requires to fully maintain its long-term competitive position and its unit volume. (If the business requires additional working capital to maintain its competitive position and unit volume, the increment also should be included in (c). However, businesses following the LIFO inventory method usually do not require additional working capital if unit volume does not change.)"
 - Warran Buffet
+
+
+
+## QE and QT.
+* QE(양적완화) 의미 - 양적온화 - 돈을 뿌리는 정책. 화폐의 가치가 하락. 시장에 돈이 많아졌기에 투자를 적극적으로하게되어 주가가 오르며, 화폐 가격으로 인해 외부로 퍼져나가게 된다. 
+* QT(양적긴축) 의미.시장에 달러 총양을 줄이는 방법. 중앙은행이 금리인상 및 긴축정책의 효과가 미미하다고 판단되면 반 강제적으로 시장에 풀린 돈을 빨아들이는 것을 의미.
+즉, 경기가 과열되었을 때 시장의 돈을 은행으로 다시 돌려놓는 정책. 양전완화를 하면 시장에 돈이 많아지고 화폐의 가치가 떨어져서 물가가 상승하는 인플레이션이 발생. 
+Another way to influence interest rates higher is to resort to a process called quantitative tighening(QT).
+QT refers to momentary policies that contract, or reduce, the FED balance sheet.
+
+
+== Balance sheet normalization.
+FED(or any central bank) shrinks its momentary reserves by either selling Treasurys(government bonds) or letting them mature and removing them from its cash balances.
+This removes liquidity, or money, from financial markets.
+
