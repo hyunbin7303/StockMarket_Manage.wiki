@@ -39,3 +39,8 @@ The rules that we need to follow.
 * Always do Dollar-Cost Averaging (DCA) - Buying stocks the same amount of money at regular intervals over a certain period of time.
 * Reduce risks through Portfolio Reblancing.
 
+
+
+
+Check this link
+https://www.investopedia.com/articles/personal-finance/020215/top-ten-us-economic-indicators.asp
